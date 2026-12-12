@@ -1,0 +1,164 @@
+[
+  {
+    "options": [
+      {
+        "name": "user",
+        "description": "確認するユーザー（未指定なら自分）",
+        "required": false,
+        "type": 6
+      }
+    ],
+    "name": "rank",
+    "description": "自分の（または指定した人の）レベルとXPを表示します",
+    "type": 1
+  },
+  {
+    "options": [],
+    "name": "leaderboard",
+    "description": "レベルランキング上位10人を表示します",
+    "type": 1
+  },
+  {
+    "options": [
+      {
+        "type": 2,
+        "name": "reward",
+        "description": "レベル到達時の報酬ロール",
+        "options": [
+          {
+            "type": 1,
+            "name": "add",
+            "description": "レベル報酬ロールを追加します",
+            "options": [
+              {
+                "max_value": 100,
+                "min_value": 1,
+                "type": 4,
+                "name": "level",
+                "description": "報酬をもらえるレベル",
+                "required": true
+              },
+              {
+                "name": "role",
+                "description": "付与する役職",
+                "required": true,
+                "type": 8
+              }
+            ]
+          },
+          {
+            "type": 1,
+            "name": "list",
+            "description": "レベル報酬ロールの一覧を表示します",
+            "options": []
+          },
+          {
+            "type": 1,
+            "name": "remove",
+            "description": "レベル報酬ロールを削除します",
+            "options": [
+              {
+                "max_value": 100,
+                "min_value": 1,
+                "type": 4,
+                "name": "level",
+                "description": "削除するレベル",
+                "required": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "name": "level",
+    "description": "レベル報酬ロールを設定します",
+    "default_member_permissions": "32",
+    "type": 1
+  },
+  {
+    "options": [
+      {
+        "type": 1,
+        "name": "janken",
+        "description": "じゃんけんをします（勝利で +10 XP）",
+        "options": [
+          {
+            "type": 3,
+            "choices": [
+              {
+                "name": "グー",
+                "value": "goo"
+              },
+              {
+                "name": "チョキ",
+                "value": "choki"
+              },
+              {
+                "name": "パー",
+                "value": "paa"
+              }
+            ],
+            "name": "choice",
+            "description": "出す手",
+            "required": true
+          }
+        ]
+      },
+      {
+        "type": 1,
+        "name": "coin",
+        "description": "コイントスをします",
+        "options": []
+      },
+      {
+        "type": 1,
+        "name": "slot",
+        "description": "スロットを回します（そろったら +10 XP）",
+        "options": []
+      },
+      {
+        "type": 2,
+        "name": "number",
+        "description": "数当てゲーム（1〜100、10回まで。正解で +30 XP）",
+        "options": [
+          {
+            "type": 1,
+            "name": "start",
+            "description": "数当てゲームを始めます",
+            "options": []
+          },
+          {
+            "type": 1,
+            "name": "guess",
+            "description": "数字を当てます",
+            "options": [
+              {
+                "max_value": 100,
+                "min_value": 1,
+                "type": 4,
+                "name": "number",
+                "description": "予想する数字（1〜100）",
+                "required": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "name": "game",
+    "description": "ミニゲームで遊びます（勝利でXPがもらえます）",
+    "type": 1
+  },
+  {
+    "options": [],
+    "name": "ping",
+    "description": "mabubot-play の応答状態を確認します",
+    "type": 1
+  },
+  {
+    "options": [],
+    "name": "help",
+    "description": "mabubot-play のコマンド一覧を表示します",
+    "type": 1
+  }
+]
